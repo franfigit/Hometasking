@@ -82,13 +82,13 @@ Hometasking/
 
 ## 🚀 Puesta en Marcha
 
-### Opción A: Todo en Docker Compose (Recomendada para tu Servidor Local)
+### Opción A: Todo en Docker Compose
 Levanta **MySQL 8.0**, **Backend API** y **Frontend (Nginx)** con un solo comando:
 
 ```bash
 docker compose up -d --build
 ```
-- La aplicación completa quedará disponible en tu red local en **`http://<IP-DE-TU-SERVIDOR>:8080`**.
+- La aplicación completa quedará disponible en tu red local en **`http://<IP-DE-TU-SERVIDOR>:8088`**.
 - Todos los contenedores tienen `restart: unless-stopped` para volver a levantar solos ante reinicios o cortes de luz.
 
 ---
